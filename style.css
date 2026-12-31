@@ -2,7 +2,7 @@
 * {
     margin: 0;
     font-family: Arial;
-    border: border-box;
+    box-sizing: border-box;
 }
 
 .navbar {
@@ -30,11 +30,33 @@
     border: 1.5px solid transparent;
 }
 
-.border:hover {
-    border: 1.5px solid white;
+.border:hover{
+    border: 3px solid #febd68;
 }
 
-/**--logo-text--*/
+/* Underline Hover Effect */
+.nav-link {
+    position: relative;
+    cursor: pointer;
+    padding-bottom: 4px;
+}
+
+.nav-link::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 3px;
+    background-color: #febd68; /* Matches your theme color */
+    transition: width 0.3s ease;
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+/**--logo-text--**/
 .logo-text {
     font-size: 20px;
     font-weight: bold;
@@ -81,5 +103,19 @@
     border-top-right-radius: 20px;
     border-bottom-right-radius: 20px;
     color: rgb(135, 206, 235);
+}
 
+.nav-search:hover {
+    border: 2px solid #febd68;
+}
+
+/**places box**/
+span {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+/**bar box**/
+.nav-bars i {
+    font-size: 30px;
 }
