@@ -48,7 +48,7 @@
     bottom: 0;
     width: 0;
     height: 3px;
-    background-color: #febd68; /* Matches your theme color */
+    background-color: #febd68;
     transition: width 0.3s ease;
 }
 
@@ -118,4 +118,79 @@ span {
 /**bar box**/
 .nav-bars i {
     font-size: 30px;
+}
+
+/**page-0**/
+.image-container {
+    position: relative;
+    width: 100%;
+    height: 720px;
+    overflow: hidden;
+    object-fit: cover;
+}
+
+/* Background image */
+.background-image {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    overflow: hidden;/* auto image changer */
+    background-image: url('dear.jpeg');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    text-align:center;
+    justify-content: center;
+    animation: change 20s infinite ease-in-out;
+}
+
+/* Overlay image */
+.overlay-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 720px;
+    object-fit: cover;
+    z-index: 2;
+}
+
+/* Overlay text */
+.content {
+    position: absolute;
+    bottom: 0%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-transform: uppercase;
+    z-index: 3;
+    color: rgb(135, 206, 235);
+    text-align: center;
+}
+
+.content span {
+    font-size: 50px;
+    font-weight: bold;
+    color: rgb(4, 192, 250);
+    text-align: center;
+}
+
+@keyframes change {
+    0% {
+        background-image: url('Dashain.jpeg');
+    }
+    25% {
+        background-image: url('badimalika.jpeg');
+    }
+    50% {
+        background-image: url('pokhara in autumn.jpg');
+    }
+    75% {
+        background-image: url('sagarmath.jpeg');
+    }
+    100% {
+        background-image: url('Rara_lake.jpg');
+    }
 }
